@@ -1,0 +1,6 @@
+# Confidential ground truth & database must NEVER be pushed to public GitHub
+private/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
