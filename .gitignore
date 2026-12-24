@@ -1,0 +1,5 @@
+# Confidential ground truth & database must NEVER be pushed to public GitHub
+private/
+*.RData
+.Rhistory
+.Rproj.user/
